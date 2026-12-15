@@ -16,7 +16,10 @@ public class Ex13_String3_ReverseEachWordInStatement1
                 rev=rev+org.charAt(j);
             }
             System.out.print(rev+" ");
+
         }
+
+
 
 
 

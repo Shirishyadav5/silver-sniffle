@@ -9,7 +9,7 @@ public class Ex13_String3_ReverseEachWordInStatement2
         for (int i = 0; i <= ar.length - 1; i++)
         {
             String org=ar[i];
-            System.out.println(reverseString(org));
+            System.out.print(reverseString(org)+" ");
         }
 
 

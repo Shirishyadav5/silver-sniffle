@@ -1,6 +1,6 @@
 package Logical.By_SanjaySir;
 
-public class Ex13_String5_RemoveDigitFromString
+public class  Ex13_String5_RemoveDigitFromString
 {
     static void main(String[] args) {
 

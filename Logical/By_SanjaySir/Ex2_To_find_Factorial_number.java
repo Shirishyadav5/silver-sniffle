@@ -15,6 +15,15 @@ public class Ex2_To_find_Factorial_number
         }
         System.out.println(fact);
 
+//        int num=5;
+//        int fact=1;
+//        for (int i=1; i<=num; i++)
+//        {
+//            fact=fact*i;
+//        }
+//        System.out.println(fact);
+
+
 
     }
 }
